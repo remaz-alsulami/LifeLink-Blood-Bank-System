@@ -10,7 +10,7 @@ Patients who need transfusions often struggle to find a suitable donor quickly. 
 
 ## My contribution
 
-I was individually responsible for four sections of the report:
+This was a team project. This repository includes only the sections I prepared individually:
 
 | Section | Deliverable | What it covers |
 |---|---|---|
@@ -18,8 +18,6 @@ I was individually responsible for four sections of the report:
 | 2.4 | Use Case Descriptions | Detailed descriptions of the two core use cases |
 | 2.6 | Domain Class Diagram | Conceptual classes, attributes, and associations |
 | 3.4 | Design Class Diagram | Design-level classes with typed attributes and operations |
-
-Chapter 1 (Introduction), Section 2.1 (Scenario of the System), and Section 2.2 (System Requirements) were written jointly by the whole team. The remaining sections were prepared by my teammates.
 
 ### 2.3 Use case diagram
 
@@ -128,17 +126,6 @@ Every step below uses an operation that appears in the diagram.
 2. The controller checks eligibility again before committing, then calls `updateRequestStatus(requestId, status)`, which updates the stored request through `RequestDA.updateStatus()`.
 3. `Notification Service` informs the hospital with `sendConfirmationToHospital(requestId, userId)` and sends the donor the appointment with `sendAppointmentDetails(userId, requestId)`.
 4. The donor sees the result through `displayAppointmentDetails(date, time, location)`.
-
-## Full report contents
-
-This repository includes only my individual sections. For reference, the full team report covers:
-
-| Chapter | Sections |
-|---|---|
-| 1. Introduction | Project overview, problem definition, proposed solution |
-| 2. System Analysis | Scenario, requirements, use case diagram, use case descriptions, system sequence diagrams, domain class diagram |
-| 3. System Design | Component diagram, detailed sequence diagrams, communication diagram, design class diagram, package diagram, deployment diagram, interface |
-| 4. Conclusion | Summary and future work |
 
 ## Repository structure
 
